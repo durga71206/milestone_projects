@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
-import ProductCard from "../components/ProductCard";
 
+import ProductCard from "../Components/ProductCard.jsx";
 function Home() {
   const [products, setProducts] = useState([]);
   const [loading, setLoading] = useState(true);
